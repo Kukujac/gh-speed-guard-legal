@@ -29,19 +29,47 @@
 <body>
 <main>
 
+<!-- DOWNLOAD SECTION -->
+<section class="download-section" id="download">
+  <h2 style="border:0;margin-top:0;padding-top:0">Download GH Speed Guard</h2>
+
+  <p>A free driving app for Ghana: speed limits, camera and traffic-light warnings, and caution areas near schools and markets.</p>
+
+  <a
+    href="https://github.com/Kukujac/gh-speed-guard-legal/releases/latest/download/Ghana-speed-guard.apk"
+    class="download-btn"
+  >
+    &#8681; Download APK
+  </a>
+
+  <small>Android APK | Version 1.0.0 | 64.4 MB</small>
+  <details style="margin-top:16px;text-align:left">
+    <summary><strong>How to install</strong></summary>
+    <ol>
+      <li>Tap <em>Download APK</em> and let the file finish downloading.</li>
+      <li>Open the file. If Android asks, allow installs from your browser, then tap <em>Install</em>.</li>
+      <li>If Play Protect shows a notice, choose <em>More details</em>, then <em>Install anyway</em>.</li>
+      <li>Open the app, allow <em>Location</em> (precise), and you are ready.</li>
+    </ol>
+  </details>
+</section>
+
+
+
 <h1>GH Speed Guard - Privacy Policy</h1>
 <p class="sub">
   Applies to the GH Speed Guard Android app<br>
   Published by <strong>GEOMAPS GHANA CONSULTS</strong><br>
-  Effective date: 14-11-2026 &nbsp;·&nbsp; Last updated: 14-11-2026
+  Effective date: 14-11-2026 &nbsp;·&nbsp; Last updated: 27-11-2026
 </p>
 
 <div class="box">
-  <strong>In one paragraph.</strong> GH Speed Guard is built to work on your phone.
-  Your location, your speed history and your speed-violation log stay on the device and are
-  never uploaded to us. The app contacts the internet only to load map pictures, to work out a
-  route when you ask for one, to check for an optional data update, and when you yourself
-  choose to send a camera report or feedback. There is no account, no advertising and no
+  <strong>In one paragraph.</strong> GH Speed Guard is built to work on your phone. Your location,
+  your speed history, your saved trips and your speed-violation log stay on the device and are
+  not uploaded to us. To use the app you register once with your name and mobile number. The
+  app contacts the internet to load map pictures, to work out a route when you ask for one, to
+  check for data updates, to confirm your registration, and when you yourself choose to report a
+  camera, report a police barrier, send feedback or share a place. There is no advertising and no
   tracking.
 </div>
 
@@ -65,8 +93,7 @@
 </p>
 <p>
   <strong>This location data stays on your phone.</strong> It is not sent to us and we cannot
-  see it. It leaves your phone only in the cases described in section 4, and only because you
-  chose to trigger them.
+  see it. It leaves your phone only in the cases described in section 4, and only because you chose to trigger them, except the registration and update checks in sections 4.7 and 4.9, which contain no location.
 </p>
 
 <h2>3. Information stored only on your phone</h2>
@@ -77,7 +104,9 @@
   <li>Your speed-violation log: date and time, road name, coordinates, the speed limit,
       your peak speed and how long the violation lasted. Up to 1,000 entries are kept.
       You can clear the log at any time from the log screen.</li>
-  <li>Your settings, and your list of camera reports that are waiting to be sent.</li>
+  <li>Your settings, your saved Home places, and your list of camera reports that are waiting to be sent.</li>
+  <li>Your saved trips (the route you drove, with times and speeds), if trip saving is on. You can
+      turn it off, delete trips, or share a trip as a file yourself.</li>
   <li>Street map pictures you have already viewed, so that they still display offline.
       Satellite pictures are never saved.</li>
   <li>Routes you have planned, so you can follow them without a connection.</li>
@@ -90,7 +119,7 @@
 
 <h2>4. When information leaves your phone</h2>
 <p>
-  There are only five cases. In each one the data goes to the recipient named, for the purpose
+  These are the cases. In each one the data goes to the recipient named, for the purpose
   named, and only when you use that feature. We do not sell or rent personal data, and we do
   not share it with advertisers or data brokers.
 </p>
@@ -193,14 +222,62 @@
   whether a newer offline data pack exists. That request contains no personal data.
 </p>
 
-<h2>5. Messages and feedback (only if enabled in your build)</h2>
+<h3>4.7 Registration and access</h3>
+<p>
+  To use the app you register once. The app sends the following to our access service, which runs on
+  Cloudflare's network: your <strong>name</strong>, your <strong>mobile number</strong>, the app
+  version, your <strong>phone model and Android version</strong> (for example "SM-T295 Android 11"),
+  and a random installation identifier created by the app. The installation identifier is not your
+  advertising ID and is not linked to your phone's hardware identifiers.
+</p>
+<p>
+  Where a confirmation code is used, your number is also given to our text-message provider
+  (<strong>Arkesel</strong>) so that it can send you a 6-digit code. After that the app contacts the
+  service now and then (at most about once an hour) so we can see that your registration is still
+  active, record when the app was last used, and switch access on or off. <strong>These contacts do
+  not include your location.</strong>
+</p>
+<p>
+  We use this information to run the service, to prevent abuse, to understand which app versions and
+  phones are in use, and to contact you about the app. You can ask us to delete your registration at
+  any time (see section 11).
+</p>
+
+<h3>4.8 Police barrier reports and shared barriers</h3>
+<p>
+  If you tap the barrier button to report a police barrier, the app sends <strong>your position at
+  that moment</strong> and your installation identifier to our service. The position is shown on the
+  maps of other drivers as a barrier, <strong>without your name or number</strong>, for a few hours,
+  and is then deleted automatically. The identifier is used to limit repeated reports and to stop
+  one person confirming their own report. Barrier positions reported by others are downloaded to your
+  phone to warn you; your own location is not sent for that.
+</p>
+
+<h3>4.9 Data updates</h3>
+<p>
+  The app may check for newer offline data (cameras, speed limits and the road pack) on
+  <strong>GitHub</strong> (<code>github.com</code> and <code>raw.githubusercontent.com</code>).
+  GitHub sees your device's internet address. The request contains no personal data, and the
+  downloaded files are digitally signed by us so the app accepts only data that we published.
+  GitHub privacy statement:
+  <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub General Privacy Statement</a>.
+</p>
+
+<h3>4.10 Sharing, when you choose to</h3>
+<p>
+  If you tap <em>Share</em> for your location or a planned route, the app prepares a message with a
+  map link and opens your phone's own share sheet. You decide which app and which people receive it.
+  Nothing is sent to us. Anyone with the link can see the place or route it shows.
+</p>
+
+<h2>5. Messages and feedback</h2>
 <p>
   When it has internet, the app can fetch short messages from us, such as notices about the
   app or its data. These messages are stored on your phone so you can read them again.
 </p>
 <p>
   If you choose to send feedback, we receive the message you typed, the contact details you
-  typed (optional), the app version and your phone's random installation identifier. We use
+  typed (optional), the app version, your phone model and your phone's random installation identifier. We use
   this only to improve the app and to reply to you. It is not shared with anyone else and is
   not used for advertising. To have your feedback deleted, email
   <a href="mailto:obiridarkojustice@gmail.com">me</a>.
@@ -227,7 +304,8 @@
 
 <h2>7. What we do not do</h2>
 <ul>
-  <li>We do not require an account, and we do not ask for your name.</li>
+  <li>We do not collect your location on any server, except the position of a police barrier when you choose to report one (section 4.8).</li>
+  <li>We do not ask for your email address, contacts, photos or any ID document.</li>
   <li>We do not show advertising.</li>
   <li>We do not use third-party analytics, crash-reporting or advertising SDKs.</li>
   <li>We do not sell, rent or trade personal data.</li>
@@ -241,6 +319,8 @@
       The violation log holds a maximum of 1,000 entries.</li>
   <li><strong>Camera report emails:</strong> kept in our mailbox for as long as needed to
       verify and incorporate the camera location, then deleted.</li>
+  <li><strong>Registration details:</strong> kept while your registration is active, and deleted when you ask us to.</li>
+  <li><strong>Police barrier reports:</strong> deleted automatically a few hours after they are made.</li>
   <li><strong>Feedback:</strong> kept until we have replied and acted on it, or until you ask
       us to delete it, whichever is sooner.</li>
   <li><strong>Map and route requests:</strong> handled by the service providers in section 4
@@ -250,7 +330,7 @@
 <h2>9. Security</h2>
 <p>
   Data held on your phone is protected by Android's app-sandboxing and by your device lock.
-  Requests to the map, route and place-search services use HTTPS. No system is perfectly
+  Requests to the map, route, place-search, registration and update services use HTTPS. No system is perfectly
   secure, so please keep your device locked and up to date.
 </p>
 
@@ -284,23 +364,6 @@
       </a>
     </p>
   
-<!-- DOWNLOAD SECTION -->
-<section class="download-section">
-  <h3>Download Ghana Speed Guard</h3>
-
-  <p>Get the latest Android version of Ghana Speed Guard.</p>
-
-  <a
-    href="https://github.com/Kukujac/gh-speed-guard-legal/releases/latest/download/Ghana-speed-guard.apk"
-    class="download-btn"
-  >
-    &#8681; Download APK
-  </a>
-
-  <small>Android APK | Version 1.0.0 | 64.4 MB</small>
-</section>
-
-
 <style>
 .contact-section,
 .download-section {
